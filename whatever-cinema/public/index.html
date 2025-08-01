@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Whatever Cinema</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="movie-area">
+      <input type="file" id="videoFile" accept="video/mp4" />
+      <video id="movie" controls></video>
+      <div id="chatMessages" class="chat-overlay"></div>
+    </div>
+    <div class="video-call-area">
+      <video id="localVideo" autoplay muted playsinline></video>
+      <video id="remoteVideo" autoplay playsinline></video>
+      <input id="chatInput" type="text" placeholder="Type a message..." />
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
